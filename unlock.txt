@@ -17,11 +17,11 @@ sol-2 = UD0FNS4LyMb2kKP0b_V4rYraZTWL51pStQACl-NGeXw
 # Chapter 3 · Introduction to Algorithm Analysis
 course-3 = VW_aH5FI4aDr_0Ay9nintBRhsYD-UDJFQRqBuQqk-iA
 td-3 = TTGd6Zc2m80mrkRwuD2egsf48RUfmRtfkwZGMV4VcYo
-sol-3 =
+sol-3 = P2uaTRRVnDEaHs6inrjyMpSFwDE0doSPVb4BePvIAkQ
 
 # Chapter 4 · Stacks
-course-4 =
-td-4 =
+course-4 = F14tWwOhvz4Yo18-ZR6ZeY_p9cFWvMJtsHQwniASGOM
+td-4 = HUcyf2hXj-EgFAdcFfxRwMuFoLlAa-jhKP8PKvhh_kc
 sol-4 =
 
 # Chapter 5 · Queues
