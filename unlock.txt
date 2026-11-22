@@ -22,12 +22,12 @@ sol-3 = P2uaTRRVnDEaHs6inrjyMpSFwDE0doSPVb4BePvIAkQ
 # Chapter 4 · Stacks
 course-4 = F14tWwOhvz4Yo18-ZR6ZeY_p9cFWvMJtsHQwniASGOM
 td-4 = HUcyf2hXj-EgFAdcFfxRwMuFoLlAa-jhKP8PKvhh_kc
-sol-4 =
+sol-4 = OjfitwWlS41XuxKhT6bK1TUZX2XEwgPPl_EJbVeyuH8
 
 # Chapter 5 · Queues
-course-5 =
-td-5 =
-sol-5 =
+course-5 = tBYteCCg1EnKTFH1_rYaEvSTGpxB8NuKaE1J4NIyI24
+td-5 = 5_kv8hVflkpXVZjdoDCJUIvXJ-it11zj9E9LchqYPX0
+sol-5 = STcttR4LfE4yRnFziqlnPFGIpBPjffIUNQHeINXsY1s
 
 # Chapter 6 · Recursion
 course-6 =
