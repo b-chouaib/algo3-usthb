@@ -30,9 +30,9 @@ td-5 = 5_kv8hVflkpXVZjdoDCJUIvXJ-it11zj9E9LchqYPX0
 sol-5 = STcttR4LfE4yRnFziqlnPFGIpBPjffIUNQHeINXsY1s
 
 # Chapter 6 · Recursion
-course-6 =
-td-6 =
-sol-6 =
+course-6 = 2a6to0-xDX4TUhVIecXluobQ5ZaV3VAFUUD0pImBW9A
+td-6 = sYQrO682_y7bKNCI6NWUAmFe4NylEkAOky2QeETG62M
+sol-6 = ECOlQLukKR2JcbrQp276kDm_oFqwGahNT6jpAkELZQ8
 
 # Chapter 7 · Trees
 course-7 =
