@@ -35,6 +35,6 @@ td-6 = sYQrO682_y7bKNCI6NWUAmFe4NylEkAOky2QeETG62M
 sol-6 = ECOlQLukKR2JcbrQp276kDm_oFqwGahNT6jpAkELZQ8
 
 # Chapter 7 · Trees
-course-7 =
-td-7 =
-sol-7 =
+course-7 = t-4LCsNaZ1FG5_0KvE10Qog3o5UYUZKPIuineAr6kFk
+td-7 = y01mMqiYOFOj9YI5UVcVBTImmGLzZnbzgMpRIUwAIng
+sol-7 = gD_CF8_5irUMp1GWdYApfV4ZKFKcqVMZ5QayOHnPwBg
